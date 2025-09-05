@@ -1,6 +1,3 @@
-**HOSTED PROJECT LINK**  
-https://github.com/Nuhajamal/pixie
-
 **PROJECT DESCRIPTION**  
 This project integrates face recognition into a CCTV system for real-time monitoring and automated attendance tracking. It simplifies surveillance by identifying individuals in live video streams and logging their attendance efficiently.
 
@@ -56,5 +53,5 @@ The third screenshot shows the attendance data saved in a CSV file. Each entry r
 ![Screenshot 2025-01-26 102304](https://github.com/user-attachments/assets/f5b9042e-2339-4d4a-bece-b3ab4503e0f0)
 
 **TEAM CONTRIBUTIONS**  
-**NUHA JAMAL:** Developed the frontend GUI and managed the project, Handled testing and debugging.  
+**MUHAMMED AFTHAB:** Developed the frontend GUI and managed the project, Handled testing and debugging.  
 **FATHIMA NAJA:** Implemented backend face recognition and encoding logic.
